@@ -23,3 +23,18 @@ public class YourPlugin extends JavaPlugin {
     }
 }
 ```
+## Example Menu
+Basic implementation of `Menu` class.
+```java
+public class DiamondMenu extends Menu {
+
+    @Override
+    public void open(@NotNull Canvas emptyCanvas, @NotNull Player player) {
+        emptyCanvas
+                // Title of the menu
+                .title("Some Empty Menu")
+                // Rows of the menu
+                .rows(6)
+        ;
+}
+```
