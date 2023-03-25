@@ -5,3 +5,7 @@ Plus includes a variety of features that streamline the plugin development proce
 
 Whether you're a professional Minecraft developer or just getting started with plugin programming, <br> 
 Plus is the perfect resource to help you build high-quality plugins with ease. So why wait? Let's dive in and start building!
+
+## Key Pages
+- [Items](https://github.com/MarcusSlover/Plus/wiki/Items)
+- [Menus](https://github.com/MarcusSlover/Plus/wiki/Menus)
