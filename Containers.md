@@ -70,7 +70,17 @@ public class ServerContainer extends SingleContainer<ServerProperties> { // spec
         }
     }
 }
+```
+### MapContainer
+This type of container is pretty much like a simple HashMap, a key-value-based cache.
+Let's say you need to store per-player data or per-team data, this is exactly what you need!
+A single key represents a unique id attached to a single file. The value is the content of that file (aka key).
+<br>
+Example on how to make custom per-player data container using `MapContainer`.
+```java
 
+
+```
 
 
 
