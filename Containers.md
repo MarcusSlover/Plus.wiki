@@ -78,7 +78,12 @@ A single key represents a unique id attached to a single file. The value is the 
 <br>
 Example on how to make custom per-player data container using `MapContainer`.
 ```java
+public class PlayerDataContainer extends MapContainer<UUID, PlayerData> {
 
+
+
+
+}
 
 ```
 
